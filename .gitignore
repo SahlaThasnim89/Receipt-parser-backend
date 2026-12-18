@@ -1,5 +1,26 @@
-# Dependency directories
+# Dependencies
 node_modules/
 
-# dotenv environment variables file
+# Build output
+dist/
+
+# Environment files
 .env
+.env.*
+!.env.example
+
+# Local database
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Uploaded receipt images (keep the folder itself tracked)
+uploads/*
+!uploads/.gitkeep
+
+# Logs and OS junk
+*.log
+.DS_Store
+Thumbs.db
